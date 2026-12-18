@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetKestrel — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0d0e12;
+      --surface: #14161e;
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #f5f7fa;
+      --muted: #9ea6b8;
+      --cyan: #6ae0ff;
+      --amber: #ffb74d;
+      --mint: #7af5b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0d0e12;
+      background: linear-gradient(90deg, var(--cyan), var(--mint), var(--amber));
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      color: var(--cyan);
+      font-size: 18px;
+      margin-top: 28px;
+      margin-bottom: 8px;
+    }
+    p, li {
+      color: #dbe0eb;
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 36px 0;
+    }
+    a {
+      color: var(--amber);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">NetKestrel • com.netkestrel</span>
+    <h1>Privacy Policy / Informativa sulla Privacy</h1>
+    <p class="meta">Effective Date / Data di entrata in vigore: December 18, 2026 &bull; Developer: M. Anedda Studio</p>
+
+    <section lang="en">
+      <h2>1. Overview (English)</h2>
+      <p>
+        <strong>NetKestrel</strong> is a defensive network diagnostics and security audit tool for Android. It helps you
+        discover devices on your own network, check open ports and services, audit router and Wi-Fi security, view IP cameras
+        you own, and test connection quality. All scans, analyses, history and settings are processed and stored
+        <strong>locally on your device</strong>. NetKestrel has no developer-operated servers.
+      </p>
+
+      <h2>2. Data Collection</h2>
+      <ul>
+        <li><strong>No Personal Accounts:</strong> NetKestrel does not require registration, login, or personal profiles.</li>
+        <li><strong>No Ads, Tracking or Analytics:</strong> NetKestrel contains no advertising networks, analytics SDKs, crash reporters, or behavioral tracking.</li>
+        <li><strong>Local Data Only:</strong> Scan results, discovered devices (IP/MAC addresses, hostnames, vendors), network history (grouped by SSID), security reports and camera settings are stored only on your device. Sensitive values such as camera credentials are kept in encrypted storage (Android Keystore / EncryptedSharedPreferences).</li>
+        <li><strong>No Sale or Sharing:</strong> The developer never receives, sells, or shares your data, because it is never sent to the developer.</li>
+        <li><strong>Backup &amp; Export:</strong> Encrypted backups and Security Check reports are created only when you request them and are saved or shared to the destination you choose.</li>
+      </ul>
+
+      <h2>3. Third-Party Network Services</h2>
+      <p>
+        Some optional features contact public third-party services directly from your device. These requests contain only the
+        data needed for the lookup (e.g. your public IP address, a domain, a CVE identifier or a device vendor/product name)
+        and are subject to the respective providers' privacy policies:
+      </p>
+      <ul>
+        <li><strong>Public IP &amp; ISP info:</strong> ipify.org, ipinfo.io</li>
+        <li><strong>Exposure check of your public IP:</strong> Shodan InternetDB (internetdb.shodan.io)</li>
+        <li><strong>Vulnerability data:</strong> NIST NVD, CISA KEV catalog, FIRST EPSS</li>
+        <li><strong>Domain / certificate lookups:</strong> crt.sh, rdap.org</li>
+        <li><strong>Speed test, DNS-over-HTTPS &amp; connectivity:</strong> Cloudflare (speed.cloudflare.com, cloudflare-dns.com), Google connectivity check</li>
+        <li><strong>Remote ping / latency tests:</strong> Globalping (api.globalping.io)</li>
+        <li><strong>Audit rules updates:</strong> GitHub (raw.githubusercontent.com)</li>
+      </ul>
+
+      <h2>4. Device Permissions</h2>
+      <ul>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required to scan your local network and run diagnostics.</li>
+        <li><strong>Wi-Fi State &amp; Multicast (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>):</strong> Used to read Wi-Fi details, scan nearby networks for security analysis, and discover devices via mDNS/SSDP/ONVIF.</li>
+        <li><strong>Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> Required by Android to read the Wi-Fi network name (SSID/BSSID) and nearby Wi-Fi scan results. NetKestrel does <strong>not</strong> collect, store or transmit your GPS location.</li>
+        <li><strong>Phone State (<code>READ_PHONE_STATE</code>):</strong> Used only to show mobile network type and signal info. No phone numbers, call data or identifiers are collected.</li>
+        <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>) &amp; App List (<code>QUERY_ALL_PACKAGES</code>):</strong> Optional, granted manually by you, used to show per-app network data usage and to audit installed apps on your device. This information is displayed locally and never transmitted.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used for alerts such as new devices joining your network or completed scans.</li>
+      </ul>
+
+      <h2>5. Responsible Use</h2>
+      <p>
+        NetKestrel is intended for diagnosing and auditing networks and devices you own or are authorized to test. It does not
+        include traffic interception, credential sniffing, brute-force or offensive features.
+      </p>
+
+      <h2>6. Children</h2>
+      <p>NetKestrel is not directed at children under 13 and does not knowingly collect any data from them.</p>
+
+      <h2>7. Changes</h2>
+      <p>This policy may be updated; changes will be published on this page with a new effective date.</p>
+
+      <h2>8. Contact</h2>
+      <p>
+        For privacy questions or support, please contact the developer:<br />
+        <strong>Email:</strong> <a href="mailto:m.anedda.creative@gmail.com">m.anedda.creative@gmail.com</a>
+      </p>
+    </section>
+
+    <hr />
+
+    <section lang="it">
+      <h2>1. Panoramica (Italiano)</h2>
+      <p>
+        <strong>NetKestrel</strong> è uno strumento difensivo di diagnostica di rete e audit di sicurezza per Android. Permette di
+        individuare i dispositivi della propria rete, verificare porte e servizi aperti, controllare la sicurezza di router e Wi-Fi,
+        visualizzare le proprie telecamere IP e testare la qualità della connessione. Tutte le scansioni, analisi, cronologia e
+        impostazioni vengono elaborate e salvate <strong>esclusivamente sul tuo dispositivo</strong>. NetKestrel non utilizza server
+        gestiti dallo sviluppatore.
+      </p>
+
+      <h2>2. Raccolta Dati</h2>
+      <ul>
+        <li><strong>Nessun account richiesto:</strong> l'app non richiede registrazione o login.</li>
+        <li><strong>Nessuna pubblicità, tracciamento o analytics:</strong> NetKestrel non integra SDK pubblicitari, di analisi, di crash reporting o di tracciamento.</li>
+        <li><strong>Dati solo in locale:</strong> risultati delle scansioni, dispositivi rilevati (indirizzi IP/MAC, hostname, produttori), cronologia delle reti (per SSID), report di sicurezza e impostazioni delle telecamere restano sul dispositivo. I dati sensibili, come le credenziali delle telecamere, sono salvati in archiviazione cifrata (Android Keystore / EncryptedSharedPreferences).</li>
+        <li><strong>Nessuna vendita o condivisione:</strong> lo sviluppatore non riceve, vende né condivide i tuoi dati, perché non gli vengono mai inviati.</li>
+        <li><strong>Backup ed esportazione:</strong> i backup cifrati e i report del Security Check vengono creati solo su tua richiesta e salvati o condivisi nella destinazione da te scelta.</li>
+      </ul>
+
+      <h2>3. Servizi di Rete di Terze Parti</h2>
+      <p>
+        Alcune funzioni opzionali contattano direttamente dal dispositivo servizi pubblici di terze parti. Le richieste contengono solo
+        i dati necessari (es. il tuo IP pubblico, un dominio, un identificativo CVE o il nome di produttore/modello di un dispositivo)
+        e sono soggette alle informative privacy dei rispettivi fornitori:
+      </p>
+      <ul>
+        <li><strong>IP pubblico e info ISP:</strong> ipify.org, ipinfo.io</li>
+        <li><strong>Verifica esposizione dell'IP pubblico:</strong> Shodan InternetDB (internetdb.shodan.io)</li>
+        <li><strong>Dati sulle vulnerabilità:</strong> NIST NVD, catalogo CISA KEV, FIRST EPSS</li>
+        <li><strong>Ricerche su domini e certificati:</strong> crt.sh, rdap.org</li>
+        <li><strong>Speed test, DNS-over-HTTPS e connettività:</strong> Cloudflare (speed.cloudflare.com, cloudflare-dns.com), controllo connettività Google</li>
+        <li><strong>Ping / latenza da remoto:</strong> Globalping (api.globalping.io)</li>
+        <li><strong>Aggiornamento regole di audit:</strong> GitHub (raw.githubusercontent.com)</li>
+      </ul>
+
+      <h2>4. Autorizzazioni del Dispositivo</h2>
+      <ul>
+        <li><strong>Internet e stato della rete (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> necessari per scansionare la rete locale ed eseguire le diagnosi.</li>
+        <li><strong>Stato Wi-Fi e multicast (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>):</strong> usati per leggere i dettagli del Wi-Fi, analizzare le reti vicine e scoprire dispositivi tramite mDNS/SSDP/ONVIF.</li>
+        <li><strong>Posizione (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> richiesta da Android per leggere il nome della rete Wi-Fi (SSID/BSSID) e i risultati della scansione Wi-Fi. NetKestrel <strong>non</strong> raccoglie, salva né trasmette la tua posizione GPS.</li>
+        <li><strong>Stato del telefono (<code>READ_PHONE_STATE</code>):</strong> usato solo per mostrare tipo di rete mobile e segnale. Non vengono raccolti numeri di telefono, dati delle chiamate o identificativi.</li>
+        <li><strong>Accesso ai dati di utilizzo (<code>PACKAGE_USAGE_STATS</code>) ed elenco app (<code>QUERY_ALL_PACKAGES</code>):</strong> opzionali e concessi manualmente da te, servono a mostrare il traffico dati per app e a verificare le app installate. Le informazioni sono mostrate solo in locale e mai trasmesse.</li>
+        <li><strong>Notifiche (<code>POST_NOTIFICATIONS</code>):</strong> per avvisi come nuovi dispositivi connessi alla rete o scansioni completate.</li>
+      </ul>
+
+      <h2>5. Uso Responsabile</h2>
+      <p>
+        NetKestrel è pensato per diagnosticare e verificare reti e dispositivi di tua proprietà o che sei autorizzato a testare.
+        Non include funzioni di intercettazione del traffico, sniffing di credenziali, brute-force o funzioni offensive.
+      </p>
+
+      <h2>6. Minori</h2>
+      <p>NetKestrel non è rivolta a minori di 13 anni e non raccoglie consapevolmente dati che li riguardano.</p>
+
+      <h2>7. Modifiche</h2>
+      <p>Questa informativa può essere aggiornata; le modifiche saranno pubblicate su questa pagina con una nuova data di entrata in vigore.</p>
+
+      <h2>8. Contatti</h2>
+      <p>
+        Per domande o supporto sulla privacy, contatta lo sviluppatore:<br />
+        <strong>Email:</strong> <a href="mailto:m.anedda.creative@gmail.com">m.anedda.creative@gmail.com</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
